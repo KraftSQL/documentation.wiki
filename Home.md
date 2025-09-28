@@ -4,9 +4,10 @@
 
 ***
 
-Modern data warehouse systems usually include a powerful SQL engine.
-Using this for your data transformations saves you extra infrastructure, but doing it all with plain SQL can become a mess.
+## Introduction
 
-**Kraft**SQL lets you craft high quality SQL code with the power of Kotlin - for high quality data.
+**Kraft**SQL allows you to develop the SQL data transformations of your ETL or ELT pipelines using [Kotlin™](https://kotlinlang.org/).
+The Kotlin™ program you write generates the SQL code and executes it in the SQL engine of your database system or data warehouse.
+At the same time you gain the power of Kotlin™ as a modern concise and type-safe programming language and the professional software engineering tools and methodologies around it - instead of a growing SQL code-base becoming hard to maintain and error-prone.
 
 Learn more about the architectural concepts of **Kraft**SQL in the [Architecture](/KraftSQL/documentation/wiki/Architecture) section.

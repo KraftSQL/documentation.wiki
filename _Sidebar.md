@@ -1,4 +1,4 @@
 # Navigation
 
-* [Home](/KraftSQL/.architecture/wiki)
-  * [Architectural Concept](/KraftSQL/.architecture/wiki/Architectural-Concept)
+* [Home](/KraftSQL/documentation/wiki)
+  * [Architectural Concept](/KraftSQL/documentation/wiki/Architectural-Concept)

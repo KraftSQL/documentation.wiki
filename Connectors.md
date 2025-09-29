@@ -1,3 +1,3 @@
 ## Official **Kraft**SQL connectors:
 
-- [Google BigQuery connector](/KraftSQL/documentation/wiki/Google-BigQuery-Connector)
+- [Google BigQuery Connector](/KraftSQL/documentation/wiki/Google-BigQuery-Connector)

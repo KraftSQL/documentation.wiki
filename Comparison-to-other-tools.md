@@ -16,7 +16,7 @@ Furthermore, different SQL engines and dialects are not hidden under an abstract
 ## dbt
 
 With [dbt](https://www.getdbt.com/blog/what-exactly-is-dbt) there is already a tool that let's you run SQL transformations in your database, especially in data warehouses.
-Indeed, **Kraft**SQL is inspired by dbt, but especially its insufficiencies.
+Indeed, **Kraft**SQL is inspired by dbt, but especially its shortcomings.
 
 dbt builds SQL just as text using jinja templating and has little to no understanding of its syntax and semantics.
 Hence, it is not able to check your code and support you when writing it.

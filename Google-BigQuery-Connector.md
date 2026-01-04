@@ -21,7 +21,7 @@ You can use the `Select` DSL:
 // all BigQuery specific SQL constructs reside in packages below `rocks.frieler.kraftsql.bq`:
 import rocks.frieler.kraftsql.bq.dsl.Select
 import rocks.frieler.kraftsql.bq.objects.Table
-// common SQL constructs from the cre library are just below `rocks.frieler.kraftsql`:
+// common SQL constructs from the core library are just below `rocks.frieler.kraftsql`:
 import rocks.frieler.kraftsql.dsl.`as`
 import rocks.frieler.kraftsql.expressions.Sum
 import rocks.frieler.kraftsql.objects.DataRow

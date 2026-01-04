@@ -13,7 +13,7 @@ In addition it is configurable through the following environment variables:
 - `KRAFTSQL_BIGQUERY_LOCATION`: the [location](https://cloud.google.com/about/locations) where statements are executed
 - `KRAFTSQL_BIGQUERY_DEFAULT_SESSION_MODE`: when set to `true`, all statements are executed in a [session](https://cloud.google.com/bigquery/docs/sessions-intro)
 
-If you need more configuration options, you can also build a custom [`BigQueryConnection`](https://github.com/KraftSQL/kraftsql-bigquery/blob/main/kraftsql-bigquery/src/main/kotlin/rocks/frieler/kraftsql/bq/engine/BigQueryConnection.kt) and configure it in the `BigQueryEngine`'s `DefaultConnection` or specify it explicitly when executing SQL statements.
+If you need more configuration options, you can also build a custom [`BigQueryConnection`](https://github.com/KraftSQL/kraftsql-bigquery/blob/main/kraftsql-bigquery/src/main/kotlin/rocks/frieler/kraftsql/bq/engine/BigQueryConnection.kt) and configure it in the `BigQueryEngine`'s `DefaultConnection` or specify it explicitly when executing SQL commands.
 
 ### 3. Writing SQL
 You can use the `Select` DSL:
